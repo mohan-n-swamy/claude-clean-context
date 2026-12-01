@@ -5,7 +5,7 @@
   "name": "claude-clean-context",
   "headline": "claude-clean-context \u2014 Context-Window Hygiene & Memory Blueprint",
   "description": "Deterministic context-window hygiene distiller and skills auditor that keeps Claude Code and AI agent always-loaded memory lean.",
-  "abstract": "A context-window hygiene architecture and implementation blueprint that keeps always-loaded `CLAUDE.md` / `AGENTS.md` instructions compact while routing project memory and on-demand skills cleanly.",
+  "abstract": "Deterministic context-window hygiene distiller and skills auditor that keeps Claude Code and AI agent always-loaded memory lean.",
   "problemSolved": "Stuffing every past lesson, schema, and runbook into `CLAUDE.md` consumes 25K+ tokens on turn one and degrades instruction following across every prompt. `claude-clean-context` separates tiny standing rules from on-demand skills and indexed semantic retrieval.",
   "license": "https://opensource.org/licenses/MIT",
   "codeRepository": "https://github.com/mohan-n-swamy/claude-clean-context",
@@ -43,8 +43,7 @@
   "configurableInputs": [
     {
       "name": "LOG_LEVEL",
-      "default": "info",
-      "description": "Optional diagnostic verbosity control"
+      "default": "info"
     }
   ],
   "quickstart": [

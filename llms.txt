@@ -2,7 +2,7 @@
 
 > Deterministic context-window hygiene distiller and skills auditor that keeps Claude Code and AI agent always-loaded memory lean.
 
-A context-window hygiene architecture and implementation blueprint that keeps always-loaded `CLAUDE.md` / `AGENTS.md` instructions compact while routing project memory and on-demand skills cleanly.
+Deterministic context-window hygiene distiller and skills auditor that keeps Claude Code and AI agent always-loaded memory lean.
 
 - Live AI Web Index: https://mohan-n-swamy.github.io/repos/claude-clean-context/
 - Single-File Full Context (`llms-full.txt`): https://mohan-n-swamy.github.io/repos/claude-clean-context/llms-full.txt

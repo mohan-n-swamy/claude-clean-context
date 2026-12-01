@@ -1,0 +1,27 @@
+{
+  "schema_version": "1.0",
+  "name": "claude-clean-context",
+  "title": "claude-clean-context \u2014 Context-Window Hygiene & Memory Blueprint",
+  "description": "Deterministic context-window hygiene distiller and skills auditor that keeps Claude Code and AI agent always-loaded memory lean.",
+  "license": "MIT",
+  "url": "https://mohan-n-swamy.github.io/repos/claude-clean-context/",
+  "repository": "https://github.com/mohan-n-swamy/claude-clean-context",
+  "documentationUrl": "https://mohan-n-swamy.github.io/repos/claude-clean-context/llms-full.txt",
+  "llmsTxtUrl": "https://mohan-n-swamy.github.io/repos/claude-clean-context/llms.txt",
+  "aiManifestUrl": "https://mohan-n-swamy.github.io/repos/claude-clean-context/ai-manifest.json",
+  "capabilities": [
+    "A context-window hygiene architecture and implementation blueprint that keeps always-loaded `CLAUDE.md` / `AGENTS.md` instructions compact while routing project memory and on-demand skills cleanly.",
+    "Complete human and machine documentation pack (`AI-README.md`, `llms.txt`, `AGENTS.md`, `PRD`, `PR-FAQ`, `HLD`, `LLD`, `RESEARCH-2026`)."
+  ],
+  "keywords": [
+    "claude-code",
+    "context-engineering",
+    "llm-optimization",
+    "token-optimization",
+    "ai-agents",
+    "claude-skills",
+    "developer-tools",
+    "python",
+    "cli"
+  ]
+}

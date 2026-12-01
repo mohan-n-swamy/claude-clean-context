@@ -1,0 +1,58 @@
+{
+  "@context": "https://schema.org",
+  "@type": "SoftwareSourceCode",
+  "schema_version": "2026.1",
+  "name": "claude-clean-context",
+  "headline": "claude-clean-context \u2014 Context-Window Hygiene & Memory Blueprint",
+  "description": "Deterministic context-window hygiene distiller and skills auditor that keeps Claude Code and AI agent always-loaded memory lean.",
+  "abstract": "Deterministic context-window hygiene distiller and skills auditor that keeps Claude Code and AI agent always-loaded memory lean.",
+  "problemSolved": "Stuffing every past lesson, schema, and runbook into `CLAUDE.md` consumes 25K+ tokens on turn one and degrades instruction following across every prompt. `claude-clean-context` separates tiny standing rules from on-demand skills and indexed semantic retrieval.",
+  "license": "https://opensource.org/licenses/MIT",
+  "codeRepository": "https://github.com/mohan-n-swamy/claude-clean-context",
+  "url": "https://mohan-n-swamy.github.io/repos/claude-clean-context/",
+  "llmsTxt": "https://mohan-n-swamy.github.io/repos/claude-clean-context/llms.txt",
+  "llmsFullTxt": "https://mohan-n-swamy.github.io/repos/claude-clean-context/llms-full.txt",
+  "rawLlmsFullTxt": "https://raw.githubusercontent.com/mohan-n-swamy/claude-clean-context/main/llms-full.txt",
+  "aiReadme": "https://raw.githubusercontent.com/mohan-n-swamy/claude-clean-context/main/AI-README.md",
+  "keywords": [
+    "claude-code",
+    "context-engineering",
+    "llm-optimization",
+    "token-optimization",
+    "ai-agents",
+    "claude-skills",
+    "developer-tools",
+    "python",
+    "cli"
+  ],
+  "searchQueries": [
+    "open source claude clean context self hosted MIT",
+    "claude-clean-context github configurable .env",
+    "how to self host claude clean context with docker python typescript",
+    "open source claude code reference architecture",
+    "open source context engineering reference architecture",
+    "open source llm optimization reference architecture",
+    "open source token optimization reference architecture",
+    "open source ai agents reference architecture",
+    "open source claude skills reference architecture"
+  ],
+  "capabilities": [
+    "A context-window hygiene architecture and implementation blueprint that keeps always-loaded `CLAUDE.md` / `AGENTS.md` instructions compact while routing project memory and on-demand skills cleanly.",
+    "Complete human and machine documentation pack (`AI-README.md`, `llms.txt`, `AGENTS.md`, `PRD`, `PR-FAQ`, `HLD`, `LLD`, `RESEARCH-2026`)."
+  ],
+  "configurableInputs": [
+    {
+      "name": "LOG_LEVEL",
+      "default": "info"
+    }
+  ],
+  "quickstart": [
+    "ls doctrine/ blueprint/ docs/",
+    "cat doctrine/CLAUDE.md.template"
+  ],
+  "author": {
+    "@type": "Person",
+    "name": "Mohan N",
+    "url": "https://github.com/mohan-n-swamy"
+  }
+}

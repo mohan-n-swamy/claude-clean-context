@@ -1,6 +1,6 @@
 # claude-clean-context
 
-[![ci](https://github.com/mohan-n-swamy/claude-clean-context/actions/workflows/ci.yml/badge.svg)](https://github.com/mohan-n-swamy/claude-clean-context/actions/workflows/ci.yml)
+[![Start](https://github.com/mohan-n-swamy/claude-clean-context/actions/workflows/start.yml/badge.svg)](https://github.com/mohan-n-swamy/claude-clean-context/actions/workflows/start.yml) [![ci](https://github.com/mohan-n-swamy/claude-clean-context/actions/workflows/ci.yml/badge.svg)](https://github.com/mohan-n-swamy/claude-clean-context/actions/workflows/ci.yml)
 
 ![A pile of stale sticky notes is swept aside, leaving three tidy shelves: a top shelf of a few sturdy guard rails, a middle shelf of on-demand folders with one being pulled out, and a bottom shelf with an open book — standing context kept to rails, with status and narrative pushed to on-demand layers](assets/concept.png)
 
@@ -36,7 +36,15 @@ If a line is status, a resume snapshot, or closed work, it belongs in a lazy ret
 
 ## Quick Start
 
-Clone the repo, then run a dry-run against one memory directory:
+```bash
+git clone https://github.com/mohan-n-swamy/claude-clean-context.git && cd claude-clean-context && make start
+```
+
+When it works, you see the dry-run demotion report for the bundled 15-pointer example followed by `PASS` lines from `tests/fixture_test.sh`, without reading `~/.claude`.
+
+Prerequisites: Python 3.8+, POSIX `sh`, `make`.
+
+Next: run a dry-run against one of your own memory directories:
 
 ```bash
 python3 memory-distill.py --mem-dir ~/.claude/projects/<your-project>/memory
